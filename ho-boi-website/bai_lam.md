@@ -3,7 +3,7 @@
 - **Mã đề:** 01
 - **Họ tên:** Trần Thái Huy
 - **Lớp:** CNTT1-HCM-KS26
-- **Link repository:**
+- **Link repository:** https://github.com/tranthaihuy26052004-gif/HCM-KS26-CNTT1_Nhap-mon-CNTT_Hackathon02.git
 - **Hệ điều hành (Windows/macOS):** Windows
 
 ## 4.2. Thao tác máy tính cơ bản bằng CLI
